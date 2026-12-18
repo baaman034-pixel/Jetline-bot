@@ -34,7 +34,7 @@ def make_report(orders, title):
 
 @bot.message_handler(commands=['start'])
 def start(m):
-    bot.send_message(m.chat.id, "🚀 JETLINE EXPRESS - Админ\n\n1. Сфоткай бумажку и отправь сюда\n2. Выбери курьера\n3. Команда /report - отчет")
+    bot.send_message(m.chat.id, "🚀 JETLINE EXPRESS - Админ\n\n1. Сфоткай бумажку и отправь сюда\n2. Выбери курьера\n3. Команда /report - отчет", reply_markup=types.ReplyKeyboardRemove())
 
 @bot.message_handler(content_types=['photo'])
 def photo(m):
